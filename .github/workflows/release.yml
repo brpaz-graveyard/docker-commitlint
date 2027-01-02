@@ -71,7 +71,7 @@ jobs:
             COMMITLINT_VERSION: ${{ env.COMMITLINT_VERSION }}
 
       - name: Run container tests
-        uses: brpaz/structure-tests-action@ec5bb015cade40cf1d136b03e0dcc3b76ef5dbf6 # 1.2.0
+        uses: brpaz/structure-tests-action@dac5ee013c28d64b5da3ec7cf0b0cb8b22027cf6 # 1.4.0
         with:
           image: ${{env.TEST_IMAGE_NAME}}
           configFile: structure-tests.yaml
